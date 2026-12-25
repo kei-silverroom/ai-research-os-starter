@@ -1,0 +1,19 @@
+# Data & large artifacts (never commit)
+/data
+*.parquet
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.csv
+*.zip
+
+# Local runtime & secrets
+.env
+.env.*
+.review-state.json
+__pycache__/
+*.pyc
+.DS_Store
